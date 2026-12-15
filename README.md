@@ -3,7 +3,7 @@
 **AI-assisted coaching for table tennis doubles: single-camera player tracking, after-rally audio cues, and post-game video review on iOS.**
  
 <p align="center">
-  <img src="assets/teaser.jpg" alt="Pairfect system pipeline and coaching outputs" width="900">
+  <img src="teaser.jpg" alt="Pairfect system pipeline and coaching outputs" width="900">
 </p>
  
 In table tennis doubles, each player has to move with their partner, not only on their own. After every shot the hitter must clear the partner's path, rotate out to the correct side, and recover behind the partner, all within a second or two. Novice and intermediate players find this hard to learn, and most existing AI table tennis tools focus on individual strokes, ball tracking, or match statistics rather than **how two players move together**.
@@ -17,20 +17,20 @@ Pairfect is an iOS app that watches a doubles pair through one phone camera, che
  
 ## Features
  
-- 📱 **Single-device setup**: runs on one iPhone using the rear wide-angle camera. No external cameras, wearables, or instrumented equipment.
-- 📐 **Three-tap table calibration**: tap the left, center, and right points of the table's near edge to set up a table-relative coordinate system, so the rules work across phone positions and table sizes.
-- 🧍‍🧍 **Two-player tracking**: Apple Vision human detection with a body-pose fallback, stable Player1/Player2 identities, and automatic detection of the current hitter.
-- ⏱️ **Automatic rally segmentation**: rallies start and end based on player motion, so there are no manual start/stop buttons.
-- 🗣️ **After-rally audio feedback**: rule-engine events turned into speech with `AVSpeechSynthesizer`.
-- 🎬 **Post-game review**: synchronized video playback, AI suggestion cards, a review timeline with event markers, a coordination score, and a 2D court map with movement trails.
-- 📂 **Imported video support**: external videos without tracking data are re-analyzed frame by frame.
+- **Single-device setup**: runs on one iPhone using the rear wide-angle camera. No external cameras, wearables, or instrumented equipment.
+- **Three-tap table calibration**: tap the left, center, and right points of the table's near edge to set up a table-relative coordinate system, so the rules work across phone positions and table sizes.
+- **Two-player tracking**: Apple Vision human detection with a body-pose fallback, stable Player1/Player2 identities, and automatic detection of the current hitter.
+- **Automatic rally segmentation**: rallies start and end based on player motion, so there are no manual start/stop buttons.
+- **After-rally audio feedback**: rule-engine events turned into speech with `AVSpeechSynthesizer`.
+- **Post-game review**: synchronized video playback, AI suggestion cards, a review timeline with event markers, a coordination score, and a 2D court map with movement trails.
+- **Imported video support**: external videos without tracking data are re-analyzed frame by frame.
  
 ## Doubles Rotation Model
  
 Based on interviews with two professional table tennis coaches, Pairfect models doubles rotation as a simple **side-out-and-back** movement: the hitter exits toward the side of the table where they hit, then recovers behind the partner.
  
 <p align="center">
-  <img src="assets/zone_model.png" alt="Three-zone model: Hitting Zone, Rotation Zones, Ready Zone" width="900">
+  <img src="zone_model.png" alt="Three-zone model: Hitting Zone, Rotation Zones, Ready Zone" width="900">
 </p>
  
 The area in front of the table is divided into a **Hitting Zone**, two side **Rotation Zones**, and a **Ready Zone**. Pairfect detects the four beginner errors the coaches identified most often:
@@ -72,9 +72,9 @@ Project foot points into calibrated table coordinates → determine hitter
 ## Post-Game Review
  
 <p align="center">
-  <img src="assets/video_review.jpg" alt="Video review interface with AI suggestion and timeline" height="520">
+  <img src="video_review.jpg" alt="Video review interface with AI suggestion and timeline" height="520">
   &nbsp;&nbsp;
-  <img src="assets/coordination_score.jpg" alt="Coordination score card" height="380">
+  <img src="coordination_score.jpg" alt="Coordination score card" height="380">
 </p>
  
 The review screen combines synchronized video, AI suggestion cards, timeline markers that jump to each detected event, and a 2D court map. A **coordination score** gives an at-a-glance summary:
